@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Taxi",
+    "amount": 5000,
+    "type": "transport"
+  },
+  {
+    "id": 2,
+    "name": "Burger",
+    "amount": 12000,
+    "type": "food"
+  },
+  {
+    "id": 3,
+    "name": "Game",
+    "amount": 10000,
+    "type": "fun"
+  },
+  {
+    "name": "Khuushuur",
+    "amount": 6000,
+    "type": "food",
+    "id": 4
+  }
+]
